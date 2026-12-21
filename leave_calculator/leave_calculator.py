@@ -1,5 +1,5 @@
 import datetime
-
+import math
 
 def ask_for_date(prompt: str) -> datetime.date:
     while True:
