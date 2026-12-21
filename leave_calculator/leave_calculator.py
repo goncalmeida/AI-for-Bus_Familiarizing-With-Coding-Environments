@@ -32,7 +32,7 @@ def calculate_accrued_leave(
     days_in_year = datetime.date(check_date.year, 12, 31).timetuple().tm_yday
     half_days = (25 * elapsed_days * 2) // days_in_year
     accrued_leave = half_days / 2
-    return accrued_leave + min(carried_over_days, 5)
+    return accrued_leave + min(carried_over_days, 3)
 
 
 def main() -> None:
