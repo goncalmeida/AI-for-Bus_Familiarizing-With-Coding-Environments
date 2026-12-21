@@ -1,4 +1,7 @@
-# Sample annual leave policy
+---
+name: leave-policy
+description: The sample annual leave policy. Use when building, changing, explaining or testing anything that works out annual leave, leave balances, carry-over or leave taken.
+---
 
 Follow this leave policy exactly. If something is not covered, say so and ask me. Do not decide it on your own.
 
@@ -9,7 +12,3 @@ Follow this leave policy exactly. If something is not covered, say so and ask me
 - Round the leave built up down to the nearest half day.
 - Show a negative balance if more leave has been taken than built up.
 - If the date to check is before the start date, say so instead of giving a number.
-
-# Annual Leave Calculator Plan
-
-I want to build an annual leave calculator in Python, as a script called leave_calculator.py in the folder leave-calculator. It must follow the rules in leave-calculator/leave_policy.md, so read that file first. We will build it in small steps. Before you write any code, show me your plan as a numbered list in plain English. Do not create or change any file yet.
